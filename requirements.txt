@@ -1,0 +1,9 @@
+experta==1.9.4
+streamlit==1.29.0
+pandas==2.1.4
+python-dateutil==2.8.2
+requests>=2.31.0
+experta==1.9.4
+streamlit==1.29.0
+pandas==2.1.4
+python-dateutil==2.8.2
